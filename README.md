@@ -1,8 +1,4 @@
-<p align="center" width="100%">
-    <img height="100" src="https://github.com/said7388/developer-portfolio/assets/77630868/c0064908-cd5f-4751-a77c-eba90a62b55c">
-</p>
-
-<h1 align="center">Developer Portfolio</h1>
+<h1 align="center">Palak's Developer Portfolio</h1>
 
 <p align="center">
   <strong>A modern, responsive, and customizable portfolio template for developers and freelancers</strong>
@@ -16,7 +12,6 @@
 </p>
 
 <p align="center">
-  <a href="#demo-movie_camera">Demo</a> •
   <a href="#features-sparkles">Features</a> •
   <a href="#installation-arrow_down">Installation</a> •
   <a href="#usage-joystick">Usage</a> •
@@ -29,20 +24,6 @@
 ## Overview
 
 A professional portfolio template built with **Next.js 16**, **React 19**, and **Tailwind CSS 4**. Features a modern App Router architecture, server components, and data-driven configuration for easy customization.
-
----
-
-## Demo :movie_camera:
-
-<p align="center">
-  <img src="./public/image/screen.png" alt="Portfolio Screenshot" width="100%">
-</p>
-
-<p align="center">
-  <a href="https://abusaid.netlify.app/" target="_blank">
-    <strong>🚀 View Live Demo</strong>
-  </a>
-</p>
 
 ---
 
@@ -97,7 +78,6 @@ This portfolio leverages the latest Next.js 16 and React 19 capabilities:
 ## Table of Contents :scroll:
 
 - [Overview](#overview)
-- [Demo](#demo-movie_camera)
 - [Features](#features-sparkles)
 - [Sections](#sections-bookmark)
 - [Tech Stack](#tech-stack-computer)
@@ -159,11 +139,11 @@ pnpm --version  # or npm --version
 
 ## Getting Started :dart:
 
-### 1. Fork and Clone the Repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<YOUR_GITHUB_USERNAME>/developer-portfolio.git
-cd developer-portfolio
+git clone https://github.com/palakdogra31/Personal-Portfolio.git
+cd Personal-Portfolio
 ```
 
 ### 2. Install Dependencies
@@ -329,7 +309,7 @@ profile: "/your-image-name.png"; // or .jpg, .webp
 
 ### 🚀 Deploy to Vercel (Recommended)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/said7388/developer-portfolio)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/palakdogra31/Personal-Portfolio)
 
 **Manual Deployment:**
 
@@ -350,7 +330,7 @@ profile: "/your-image-name.png"; // or .jpg, .webp
 
 ### 🌐 Deploy to Netlify
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/said7388/developer-portfolio)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/palakdogra31/Personal-Portfolio)
 
 **Manual Deployment:**
 
@@ -581,13 +561,13 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ## Support :coffee:
 
-- ⭐ [Star the repository](https://github.com/said7388/developer-portfolio/stargazers)
-- � [Report bugs](https://github.com/said7388/developer-portfolio/issues)
-- � [Suggest features](https://github.com/said7388/developer-portfolio/discussions)
+- ⭐ [Star the repository](https://github.com/palakdogra31/Personal-Portfolio/stargazers)
+- 🐛 [Report bugs](https://github.com/palakdogra31/Personal-Portfolio/issues)
+- 💡 [Suggest features](https://github.com/palakdogra31/Personal-Portfolio/discussions)
 
 ---
 
-![GitHub stars](https://img.shields.io/github/stars/said7388/developer-portfolio?style=social)
-![GitHub forks](https://img.shields.io/github/forks/said7388/developer-portfolio?style=social)
-![GitHub issues](https://img.shields.io/github/issues/said7388/developer-portfolio)
-![GitHub license](https://img.shields.io/github/license/said7388/developer-portfolio)
+![GitHub stars](https://img.shields.io/github/stars/palakdogra31/Personal-Portfolio?style=social)
+![GitHub forks](https://img.shields.io/github/forks/palakdogra31/Personal-Portfolio?style=social)
+![GitHub issues](https://img.shields.io/github/issues/palakdogra31/Personal-Portfolio)
+![GitHub license](https://img.shields.io/github/license/palakdogra31/Personal-Portfolio)
